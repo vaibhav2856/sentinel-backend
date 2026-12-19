@@ -1,0 +1,12 @@
+services:
+  sentinel-engine:
+    build: .
+    container_name: sentinel3d-engine
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      SENTINEL_API_KEY: ${SENTINEL_API_KEY:?Set SENTINEL_API_KEY in .env}
+      FRONTEND_ORIGINS: ${FRONTEND_ORIGINS:-*}
+    volumes:
+      - ./sentinel_3d_data:/app/sentinel_3d_data

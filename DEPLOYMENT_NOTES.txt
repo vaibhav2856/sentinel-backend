@@ -1,0 +1,6 @@
+SENTINEL 3D Vercel deployment package
+
+Deploy backend/ as a persistent Docker service first, then deploy vercel/ as a Vercel project (Root Directory = vercel).
+Set BACKEND_URL, BACKEND_API_KEY, FRONTEND_ORIGINS on Vercel. Set SENTINEL_API_KEY on the backend.
+Use browser/sentinel-camera.js in the frontend to stream the client device camera.
+See README.md for full instructions and the Arduino bridge.
